@@ -1,0 +1,26 @@
+[Unit]
+Description=Poster Generator Telegram bot
+After=network.target
+
+[Service]
+WorkingDirectory=/home/poster/opt/poster-generator
+
+ExecStart=/home/gleb/.nvm/versions/node/v18.16.0/bin/node bot.js
+
+Restart=always
+RestartSec=5
+
+User=poster
+Group=poster
+
+Environment=NODE_ENV=production
+
+EnvironmentFile=-/home/poster/opt/poster-generator.env
+
+StandardOutput=journal
+StandardError=journal
+
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
