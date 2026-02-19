@@ -30,4 +30,4 @@ sudo systemctl restart postergen-bot.service
 templates/<имя-шаблона>
 ```
 
-Для подробной информации о создании и настройке шаблонов смотрите README.md движка шаблонов poster-layout.
+Для подробной информации о создании и настройке шаблонов смотрите README.md движка шаблонов [poster-layout](https://github.com/hostgame/poster-layout).
