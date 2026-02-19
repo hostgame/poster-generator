@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="fonts.css">
+  <title>Регулярный ивент</title>
+
+  <style type="text/css">
+    body {
+        padding: 3% 13%;
+        font-family: 'Inter-Light';
+    }
+
+    /* Фоны */
+    .bg-white { background-image: url('./assets/backgrounds/monochrome.png'); background-size: cover; }
+    .bg-green { background-image: url('./assets/backgrounds/htb.jpg'); background-size: cover; }
+
+    /* Цвета */
+    .color-white { color: #ffffff; }
+    .color-red { color: #BF1423; }
+    .color-green { color: #7A9A85; }
+
+    .title {
+      font-family: 'Pobeda-Bold' !important;
+      font-size: 90px;
+      margin: 0;
+    }
+
+    .subtitle {
+      font-family: 'Pobeda-Regular' !important;
+      font-size: 68px;
+      margin: 0;
+      font-weight: normal;
+    }
+
+    .speaker {
+      font-family: 'Pobeda-Bold' !important;
+      font-size: 68px;
+      margin-top: 25px;
+    }
+
+    .subtext {
+      font-size: 30px;
+      height: 82px;
+      line-height: 82px;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        margin-bottom: auto;
+    }
+
+    .header.date {
+        width: 30%;
+    }
+
+    .header.logo {
+        width: 30%;
+    }
+
+    .footer {
+        display: flex;
+        /* margin-top: 60px; */
+    }
+
+    .address {
+        margin-left: auto;
+        text-align: right;
+    }
+
+    .logo {
+        margin: 0 auto;
+        width: 114px;
+        height: 114px;
+    }
+
+    .text-logo {
+        height: 61px;
+    }
+
+    .date {
+        font-size: 30px;
+    }
+
+    .poster {
+        display: flex;
+        height: 570px;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
+    .footer .address {
+      font-size: 30px;
+    }
+
+    .footer .time {
+      font-size: 40px;
+    }
+  </style>
+</head>
+<body class="bg-{{Фон}}" data-default="white" data-options="white|green" data-width="957" data-height="701">
+  <div class="poster">
+    <div class="header">
+      <img class="text-logo" src="../../{{Лого слева}}" data-default="templates/event-default/assets/logos/text-logo-blackice.png" data-options="templates/event-default/assets/logos/text-logo-blackice.png|templates/event-default/assets/logos/text-logo-energo.png" data-upload="true"/>
+      <img class="logo" src="{{Лого главное}}" data-default="assets/logos/logo-red.png" data-options="assets/logos/logo-white.png|assets/logos/logo-red.png|assets/logos/logo-green.png"/>
+      <div class="date color-{{Цвет даты}}" data-default="white" data-options="white|red|green">
+        {{Дата}}<!--default:12/05/2024-->
+      </div>
+    </div>
+    <div class="content">      
+      <h1 class="title color-{{Цвет заголовка}}" data-default="red" data-options="white|red|green">
+        {{Заголовок}}<!--default:SOC-Аналитика-->
+      </h1>
+      <h2 class="subtitle color-{{Цвет подзаголовка}}" data-default="white" data-options="white|red|green">
+        {{Подзаголовок}}<!--default:В хакерспейсе-->
+      </h2>
+      <div class="speaker color-{{Цвет спикера}}" data-default="white" data-options="white|red|green">
+        {{Спикер}}<!--default:Tofik-->
+      </div>
+      <div class="subtext color-{{Цвет подтекста}}" data-default="white" data-options="white|red|green">
+        {{Подтекст}}<!--default:--->
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="time color-{{Цвет времени}}" data-default="white" data-options="white|red|green">
+        {{Время}}<!--default:18:00-->
+      </div>
+      <div class="address color-{{Цвет адресса}}" data-default="white" data-options="white|red|green">
+        {{Адрес}}<!--default:г. Алматы<br/>ул. Жибек Жолы 66/1-->
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

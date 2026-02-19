@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="fonts.css">
+  <title>Доклад на митапе</title>
+
+  <style type="text/css">
+    body {
+        padding: 3% 13%;
+        font-family: 'Inter-Light';
+    }
+
+    /* Фоны */
+    .bg { background-image: url('./assets/backgrounds/monochrome.jpg'); background-size: cover; }
+
+    /* Цвета */
+    .color-white { color: #ffffff; }
+    .color-red { color: #BF1423; }
+    .color-green { color: #7A9A85; }
+
+    .title {
+      font-family: 'Pobeda-Bold' !important;
+      font-size: 105px;
+      margin: 0;
+      /* min-height: 145px; */
+      max-height: 160px;
+    }
+
+    .subtitle {
+      font-family: 'Pobeda-Bold' !important;
+      font-size: 68px;
+      margin: 0;
+      font-weight: normal;
+      margin-top: 65px;
+    }
+
+    .speaker {
+      font-family: 'Pobeda-Bold' !important;
+      font-size: 68px;
+      margin-top: 65px;
+    }
+
+    .subtext {
+      font-size: 30px;
+      max-height: 110px;
+      /* height: 110px; */
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        margin-bottom: auto;
+    }
+
+    .header.date {
+        width: 30%;
+    }
+
+    .header.logo {
+        width: 30%;
+    }
+
+    .footer {
+        display: flex;
+        margin-top: 40px;
+    }
+
+    .address {
+        margin-left: auto;
+        text-align: right;
+    }
+
+    .logo {
+        margin: 0 auto;
+        width: 114px;
+        height: 114px;
+    }
+
+    .text-logo {
+        min-height: 61px;
+        max-width: 151px;
+    }
+
+    .date {
+        font-size: 30px;
+    }
+
+    .poster {
+        display: flex;
+        height: 862px;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
+    .footer .address {
+      font-size: 30px;
+    }
+
+    .footer .time {
+      font-size: 40px;
+    }
+
+    .portrait {
+        width: 100vw;
+        height: 100vh;
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: flex-end; /* прижать вправо */
+        align-items: center;
+        z-index: -1;
+    }
+
+    .portrait img {
+        height: 587px;
+    }
+  </style>
+</head>
+<body class="bg" data-width="956" data-height="956">
+  <div class="poster">
+    <div class="portrait">
+      <img src="../../{{Портрет}}" data-default="templates/event-meetup/assets/bakhram.png" data-upload="true">
+    </div>
+    <div class="header">
+      <img class="text-logo" src="../../{{Лого слева}}" data-default="templates/event-meetup/assets/logos/text-logo-blackice.png" data-options="templates/event-meetup/assets/logos/text-logo-blackice.png|templates/event-meetup/assets/logos/text-logo-energo.png" data-upload="true"/>
+      <img class="logo" src="{{Лого главное}}" data-default="assets/logos/logo-red.png" data-options="assets/logos/logo-white.png|assets/logos/logo-red.png|assets/logos/logo-green.png"/>
+      <div class="date color-{{Цвет даты}}" data-default="white" data-options="white|red|green">
+        {{Дата}}<!--default:12/05/2024-->
+      </div>
+    </div>
+    <div class="content">      
+      <h1 class="title color-{{Цвет заголовка}}" data-default="red" data-options="white|red|green">
+        {{Заголовок}}<!--default:2600<br/>Meet up-->
+      </h1>
+      <h2 class="subtitle color-{{Цвет подзаголовка}}" data-default="white" data-options="white|red|green">
+        {{Подзаголовок}}<!--default:Уязвимость<br/>react2shell-->
+      </h2>
+      <div class="subtext color-{{Цвет подтекста}}" data-default="white" data-options="white|red|green">
+        {{Подтекст}}<!--default:(CVSS 10.0)<br/>в React, превратившая<br/>фронтенд-стек в точку<br/>входа для RCE.-->
+      </div>
+      <div class="speaker color-{{Цвет спикера}}" data-default="white" data-options="white|red|green">
+        {{Спикер}}<!--default:Bakhram-->
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="time color-{{Цвет времени}}" data-default="white" data-options="white|red|green">
+        {{Время}}<!--default:17:30-->
+      </div>
+      <div class="address color-{{Цвет адреса}}" data-default="white" data-options="white|red|green">
+        {{Адрес}}<!--default:г. Алматы<br/>Community Bar-->
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
